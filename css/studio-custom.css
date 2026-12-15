@@ -1,0 +1,1641 @@
+/* === ARCHIVO GENERADO POR VISUAL STUDIO KIT === */
+
+/* [vsk-rule:[data-vsk="el-5bbut7hak"]] */
+/* meta:{"props":{},"texture":{"enabled":true,"url":"assets/textura.webp","opacity":0.49,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-5bbut7hak"] {
+  position: relative;
+}
+[data-vsk="el-5bbut7hak"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-5bbut7hak"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.49;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-9pv3uue32"]] */
+/* meta:{"props":{},"texture":{"enabled":true,"url":"assets/textura.webp","opacity":0.49,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-9pv3uue32"] {
+  position: relative;
+}
+[data-vsk="el-9pv3uue32"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-9pv3uue32"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.49;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-60imzfft9"]] */
+/* meta:{"props":{},"texture":{"enabled":true,"url":"assets/textura.webp","opacity":0.49,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-60imzfft9"] {
+  position: relative;
+}
+[data-vsk="el-60imzfft9"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-60imzfft9"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.49;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-mgxwtxmer"]] */
+/* meta:{"props":{"border-top":"1px solid rgba(255, 255, 255, 0.08)","border-right":"1px solid rgba(255, 255, 255, 0.08)","border-bottom":"1px solid rgba(255, 255, 255, 0.08)","border-left":"1px solid rgba(255, 255, 255, 0.08)"},"texture":{"enabled":true,"url":"assets/textura.webp","opacity":0.49,"size":"760px","bgColor":"","fixed":true},"page":"/paginas/pixelfest/"} */
+[data-vsk="el-mgxwtxmer"] {
+  position: relative;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-left: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+[data-vsk="el-mgxwtxmer"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-mgxwtxmer"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.49;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-0jn2hvnf7"]] */
+/* meta:{"props":{"border-top":"1px solid rgba(255, 255, 255, 0.08)","border-right":"1px solid rgba(255, 255, 255, 0.08)","border-bottom":"1px solid rgba(255, 255, 255, 0.08)","border-left":"1px solid rgba(255, 255, 255, 0.08)"},"texture":{"enabled":true,"url":"assets/textura.webp","opacity":0.49,"size":"760px","bgColor":"","fixed":true},"page":"/paginas/pixelfest/"} */
+[data-vsk="el-0jn2hvnf7"] {
+  position: relative;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-left: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+[data-vsk="el-0jn2hvnf7"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-0jn2hvnf7"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.49;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-7veizjl6h"]] */
+/* meta:{"props":{"border-top":"1px solid rgba(255, 255, 255, 0.08)","border-right":"1px solid rgba(255, 255, 255, 0.08)","border-bottom":"1px solid rgba(255, 255, 255, 0.08)","border-left":"1px solid rgba(255, 255, 255, 0.08)"},"texture":{"enabled":true,"url":"assets/textura.webp","opacity":0.49,"size":"760px","bgColor":"","fixed":true},"page":"/paginas/pixelfest/"} */
+[data-vsk="el-7veizjl6h"] {
+  position: relative;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-left: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+[data-vsk="el-7veizjl6h"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-7veizjl6h"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.49;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-9f0okkyzy"]] */
+/* meta:{"props":{"border-top":"1px solid rgba(255, 255, 255, 0.08)","border-right":"1px solid rgba(255, 255, 255, 0.08)","border-bottom":"3px solid #028C2D","border-left":"1px solid rgba(255, 255, 255, 0.08)"},"texture":{"enabled":true,"url":"assets/textura.webp","opacity":0.49,"size":"760px","bgColor":"","fixed":true},"page":"/paginas/pixelfest/"} */
+[data-vsk="el-9f0okkyzy"] {
+  position: relative;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-bottom: 3px solid #028C2D !important;
+  border-left: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+[data-vsk="el-9f0okkyzy"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-9f0okkyzy"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.49;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-g1bjkc0nl"]] */
+/* meta:{"props":{"border-top":"1px solid rgba(255, 255, 255, 0.08)","border-right":"1px solid rgba(255, 255, 255, 0.08)","border-bottom":"3px solid #028C2D","border-left":"1px solid rgba(255, 255, 255, 0.08)"},"texture":{"enabled":true,"url":"assets/textura.webp","opacity":0.49,"size":"760px","bgColor":"","fixed":true},"page":"/paginas/pixelfest/"} */
+[data-vsk="el-g1bjkc0nl"] {
+  position: relative;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-bottom: 3px solid #028C2D !important;
+  border-left: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+[data-vsk="el-g1bjkc0nl"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-g1bjkc0nl"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.49;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-6z8sf25bu"]] */
+/* meta:{"props":{"border-top":"1px solid rgba(255, 255, 255, 0.08)","border-right":"1px solid rgba(255, 255, 255, 0.08)","border-bottom":"3px solid #028C2D","border-left":"1px solid rgba(255, 255, 255, 0.08)"},"texture":{"enabled":true,"url":"assets/textura.webp","opacity":0.49,"size":"760px","bgColor":"","fixed":true},"page":"/paginas/pixelfest/"} */
+[data-vsk="el-6z8sf25bu"] {
+  position: relative;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-bottom: 3px solid #028C2D !important;
+  border-left: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+[data-vsk="el-6z8sf25bu"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-6z8sf25bu"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.49;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-2de7og3ty"]] */
+/* meta:{"props":{"border-top":"1px solid rgba(255, 255, 255, 0.08)","border-right":"1px solid rgba(255, 255, 255, 0.08)","border-bottom":"3px solid #028C2D","border-left":"1px solid rgba(255, 255, 255, 0.08)"},"texture":{"enabled":true,"url":"assets/textura.webp","opacity":0.49,"size":"760px","bgColor":"","fixed":true},"page":"/paginas/pixelfest/"} */
+[data-vsk="el-2de7og3ty"] {
+  position: relative;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-bottom: 3px solid #028C2D !important;
+  border-left: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+[data-vsk="el-2de7og3ty"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-2de7og3ty"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.49;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-3ddsgj2c5"]] */
+/* meta:{"props":{"border-top":"1px solid rgba(255, 255, 255, 0.08)","border-right":"1px solid rgba(255, 255, 255, 0.08)","border-bottom":"3px solid #028C2D","border-left":"1px solid rgba(255, 255, 255, 0.08)"},"texture":{"enabled":true,"url":"assets/textura.webp","opacity":0.49,"size":"760px","bgColor":"","fixed":true},"page":"/paginas/pixelfest/"} */
+[data-vsk="el-3ddsgj2c5"] {
+  position: relative;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-bottom: 3px solid #028C2D !important;
+  border-left: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+[data-vsk="el-3ddsgj2c5"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-3ddsgj2c5"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.49;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-g8452gk6w"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"transparent","color":"#cfcfc2"},"texture":null} */
+[data-vsk="el-g8452gk6w"] {
+  background-color: transparent !important;
+  color: #cfcfc2 !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-l1vetwadw"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"color":"#cfcfc2"},"texture":null} */
+[data-vsk="el-l1vetwadw"] {
+  color: #cfcfc2 !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-d1pgzp29h"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"color":"#028b2d"},"texture":null} */
+[data-vsk="el-d1pgzp29h"] {
+  color: #028b2d !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-w7j568bki"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"color":"#028b2d"},"texture":null} */
+[data-vsk="el-w7j568bki"] {
+  color: #028b2d !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-kghij7gwl"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"color":"#15803d"},"texture":null} */
+[data-vsk="el-kghij7gwl"] {
+  color: #15803d !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-x35beokma"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"color":"#028b2d"},"texture":null} */
+[data-vsk="el-x35beokma"] {
+  color: #028b2d !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-j9z5ujcfd"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"grid-template-columns":"minmax(0, 51fr) minmax(0, 49fr)"},"texture":null} */
+[data-vsk="el-j9z5ujcfd"] {
+  grid-template-columns: minmax(0, 51fr) minmax(0, 49fr) !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-apmclmrjm"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"color":"#028b2d"},"texture":null} */
+[data-vsk="el-apmclmrjm"] {
+  color: #028b2d !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-25gvnktb7"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"color":"#cfcfc2","background-color":"#1a1a1a"},"texture":null} */
+[data-vsk="el-25gvnktb7"] {
+  color: #cfcfc2 !important;
+  background-color: #1a1a1a !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-dckgs72hn"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"width":"127px","max-width":"100%","color":"#cfcfc2"},"texture":null} */
+[data-vsk="el-dckgs72hn"] {
+  width: 127px !important;
+  max-width: 100% !important;
+  color: #cfcfc2 !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-8assmr6k3"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"width":"179px","max-width":"100%","position":"relative","left":"-74px","top":"1px"},"texture":null} */
+[data-vsk="el-8assmr6k3"] {
+  width: 179px !important;
+  max-width: 100% !important;
+  position: relative !important;
+  left: -74px !important;
+  top: 1px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-8jgktiask"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"width":"168px","max-width":"100%","position":"relative","left":"-97px","top":"1px"},"texture":null} */
+[data-vsk="el-8jgktiask"] {
+  width: 168px !important;
+  max-width: 100% !important;
+  position: relative !important;
+  left: -97px !important;
+  top: 1px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-5t9166d7k"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"width":"99px","max-width":"100%","position":"relative","left":"525px","top":"-47px"},"texture":null} */
+[data-vsk="el-5t9166d7k"] {
+  width: 99px !important;
+  max-width: 100% !important;
+  position: relative !important;
+  left: 525px !important;
+  top: -47px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-eu6jay0vt"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"color":"#028b2d"},"texture":null} */
+[data-vsk="el-eu6jay0vt"] {
+  color: #028b2d !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-8uttbhp42"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1a1a1a"},"texture":null} */
+[data-vsk="el-8uttbhp42"] {
+  background-color: #1a1a1a !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-b4d6oqa1c"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1a1a1a"},"texture":null} */
+[data-vsk="el-b4d6oqa1c"] {
+  background-color: #1a1a1a !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-7b37ewb8v"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1a1a1a"},"texture":null} */
+[data-vsk="el-7b37ewb8v"] {
+  background-color: #1a1a1a !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-os3bblcjo"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1a1a1a"},"texture":null} */
+[data-vsk="el-os3bblcjo"] {
+  background-color: #1a1a1a !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-an9sam1tq"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1a1a1a"},"texture":null} */
+[data-vsk="el-an9sam1tq"] {
+  background-color: #1a1a1a !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-iaxe0842e"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"transparent"},"texture":null} */
+[data-vsk="el-iaxe0842e"] {
+  background-color: transparent !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-xia3jf5ly"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"transparent"},"texture":null} */
+[data-vsk="el-xia3jf5ly"] {
+  background-color: transparent !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-dognc671s"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1a1a1a"},"texture":null} */
+[data-vsk="el-dognc671s"] {
+  background-color: #1a1a1a !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-rm8o7l990"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1a1a1a"},"texture":null} */
+[data-vsk="el-rm8o7l990"] {
+  background-color: #1a1a1a !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-wbsm56b49"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1a1a1a"},"texture":null} */
+[data-vsk="el-wbsm56b49"] {
+  background-color: #1a1a1a !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-my6edzcfw"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1a1a1a"},"texture":null} */
+[data-vsk="el-my6edzcfw"] {
+  background-color: #1a1a1a !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-oqrcw8hji"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1a1a1a"},"texture":null} */
+[data-vsk="el-oqrcw8hji"] {
+  background-color: #1a1a1a !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-q0pcn7l08"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1a1a1a"},"texture":null} */
+[data-vsk="el-q0pcn7l08"] {
+  background-color: #1a1a1a !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-8cyjjxmdj"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1a1a1a"},"texture":null} */
+[data-vsk="el-8cyjjxmdj"] {
+  background-color: #1a1a1a !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-tjyinvnxd"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"transparent"},"texture":null} */
+[data-vsk="el-tjyinvnxd"] {
+  background-color: transparent !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-n5c6czu3j"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1a1a1a"},"texture":null} */
+[data-vsk="el-n5c6czu3j"] {
+  background-color: #1a1a1a !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-1e7w9uvjk"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"transparent"},"texture":null} */
+[data-vsk="el-1e7w9uvjk"] {
+  background-color: transparent !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-m55nfrcwu"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"color":"#cfcfc2"},"texture":null} */
+[data-vsk="el-m55nfrcwu"] {
+  color: #cfcfc2 !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-82ojr2wxh"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"color":"#cfcfc2","background-color":"transparent"},"texture":null} */
+[data-vsk="el-82ojr2wxh"] {
+  color: #cfcfc2 !important;
+  background-color: transparent !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-wd2qjug3i"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"color":"#cfcfc2"},"texture":null} */
+[data-vsk="el-wd2qjug3i"] {
+  color: #cfcfc2 !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-uo3j79htg"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"color":"#cfcfc2"},"texture":null} */
+[data-vsk="el-uo3j79htg"] {
+  color: #cfcfc2 !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-3lrks41rp"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"border-top":"1px solid rgba(255, 255, 255, 0.08)","border-right":"1px solid rgba(255, 255, 255, 0.08)","border-bottom":"1px solid rgba(255, 255, 255, 0.08)","border-left":"1px solid rgba(255, 255, 255, 0.08)"},"texture":{"enabled":true,"url":"assets/textura.webp","opacity":0.49,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-3lrks41rp"] {
+  position: relative;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-left: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+[data-vsk="el-3lrks41rp"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-3lrks41rp"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.49;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-rb8pyq8uv"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#028b2d"},"texture":null} */
+[data-vsk="el-rb8pyq8uv"] {
+  background-color: #028b2d !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-6bj4wvi7w"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"border-top":"1px solid #F5F5DC","border-right":"1px solid #F5F5DC","border-bottom":"1px solid #F5F5DC","border-left":"1px solid #F5F5DC"},"texture":null} */
+[data-vsk="el-6bj4wvi7w"] {
+  border-top: 1px solid #F5F5DC !important;
+  border-right: 1px solid #F5F5DC !important;
+  border-bottom: 1px solid #F5F5DC !important;
+  border-left: 1px solid #F5F5DC !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-4pg0g0bjv"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"transparent"},"texture":null} */
+[data-vsk="el-4pg0g0bjv"] {
+  background-color: transparent !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-qd808vbnu"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"color":"#028b2d"},"texture":null} */
+[data-vsk="el-qd808vbnu"] {
+  color: #028b2d !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-vvczihi4x"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1e1e1e","height":"33px","min-height":"0px"},"texture":null} */
+[data-vsk="el-vvczihi4x"] {
+  background-color: #1e1e1e !important;
+  height: 33px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-ly1c1tjxu"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1e1e1e","height":"32px","min-height":"0px"},"texture":null} */
+[data-vsk="el-ly1c1tjxu"] {
+  background-color: #1e1e1e !important;
+  height: 32px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-ixvpcfl4q"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1e1e1e","height":"34px","min-height":"0px"},"texture":null} */
+[data-vsk="el-ixvpcfl4q"] {
+  background-color: #1e1e1e !important;
+  height: 34px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-p379dlmf1"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1e1e1e","height":"31px","min-height":"0px"},"texture":null} */
+[data-vsk="el-p379dlmf1"] {
+  background-color: #1e1e1e !important;
+  height: 31px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-kxopabody"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1e1e1e"},"texture":null} */
+[data-vsk="el-kxopabody"] {
+  background-color: #1e1e1e !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-5q2ceyq6f"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1e1e1e"},"texture":null} */
+[data-vsk="el-5q2ceyq6f"] {
+  background-color: #1e1e1e !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-l3n8x4rpz"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1e1e1e"},"texture":null} */
+[data-vsk="el-l3n8x4rpz"] {
+  background-color: #1e1e1e !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-fpkmp4tv8"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1e1e1e"},"texture":null} */
+[data-vsk="el-fpkmp4tv8"] {
+  background-color: #1e1e1e !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-hb4r9hutm"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1e1e1e"},"texture":null} */
+[data-vsk="el-hb4r9hutm"] {
+  background-color: #1e1e1e !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-3c9bhjwb7"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1e1e1e"},"texture":null} */
+[data-vsk="el-3c9bhjwb7"] {
+  background-color: #1e1e1e !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-ad921pxp9"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1e1e1e"},"texture":null} */
+[data-vsk="el-ad921pxp9"] {
+  background-color: #1e1e1e !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-pbt5lb02w"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1e1e1e"},"texture":null} */
+[data-vsk="el-pbt5lb02w"] {
+  background-color: #1e1e1e !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-o5wcqe242"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1e1e1e"},"texture":null} */
+[data-vsk="el-o5wcqe242"] {
+  background-color: #1e1e1e !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-tcl95y3a7"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1e1e1e"},"texture":null} */
+[data-vsk="el-tcl95y3a7"] {
+  background-color: #1e1e1e !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-18coq44cb"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1e1e1e"},"texture":null} */
+[data-vsk="el-18coq44cb"] {
+  background-color: #1e1e1e !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-qpx3005p2"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1e1e1e"},"texture":null} */
+[data-vsk="el-qpx3005p2"] {
+  background-color: #1e1e1e !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-qhz76m7bv"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1e1e1e"},"texture":null} */
+[data-vsk="el-qhz76m7bv"] {
+  background-color: #1e1e1e !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-a65osw9go"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#1e1e1e"},"texture":null} */
+[data-vsk="el-a65osw9go"] {
+  background-color: #1e1e1e !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-cd2dmlhy6"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"border-top":"1px solid #F5F5DC","border-right":"1px solid #F5F5DC","border-bottom":"1px solid #F5F5DC","border-left":"1px solid #F5F5DC"},"texture":null} */
+[data-vsk="el-cd2dmlhy6"] {
+  border-top: 1px solid #F5F5DC !important;
+  border-right: 1px solid #F5F5DC !important;
+  border-bottom: 1px solid #F5F5DC !important;
+  border-left: 1px solid #F5F5DC !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-zt6s2kvc3"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"background-color":"#028C2D"},"texture":null,"hoverProps":{"background-color":"#cfcfc2"}} */
+[data-vsk="el-zt6s2kvc3"] {
+  transition: all 0.2s ease;
+  background-color: #028C2D !important;
+}
+[data-vsk="el-zt6s2kvc3"]:hover {
+  background-color: #cfcfc2 !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-cpto2jwbk"]] */
+/* meta:{"page":"/paginas/shoot-the-beat/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-cpto2jwbk"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-thfyqn84s"]] */
+/* meta:{"page":"/paginas/shoot-the-beat/","props":{"text-align":"justify","height":"65px","min-height":"0px"},"texture":null} */
+[data-vsk="el-thfyqn84s"] {
+  text-align: justify !important;
+  height: 65px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-3jla5dpec"]] */
+/* meta:{"page":"/paginas/shoot-the-beat/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-3jla5dpec"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-5akl6rvu2"]] */
+/* meta:{"page":"/paginas/shoot-the-beat/","props":{"width":"154px","max-width":"100%"},"texture":null} */
+[data-vsk="el-5akl6rvu2"] {
+  width: 154px !important;
+  max-width: 100% !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-va5fwxvh0"]] */
+/* meta:{"page":"/paginas/the-journey-of-migas/","props":{"width":"176px","max-width":"100%"},"texture":null} */
+[data-vsk="el-va5fwxvh0"] {
+  width: 176px !important;
+  max-width: 100% !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-06evjshik"]] */
+/* meta:{"page":"/paginas/the-journey-of-migas/","props":{"text-align":"justify","height":"69px","min-height":"0px"},"texture":null} */
+[data-vsk="el-06evjshik"] {
+  text-align: justify !important;
+  height: 69px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-ami2vuihr"]] */
+/* meta:{"page":"/paginas/the-journey-of-migas/","props":{"text-align":"justify","height":"117px","min-height":"0px"},"texture":null} */
+[data-vsk="el-ami2vuihr"] {
+  text-align: justify !important;
+  height: 117px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-5ppowvjj6"]] */
+/* meta:{"page":"/paginas/the-journey-of-migas/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-5ppowvjj6"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-4cb2wswhv"]] */
+/* meta:{"page":"/paginas/genetrace/","props":{"text-align":"justify","height":"99px","min-height":"0px"},"texture":null} */
+[data-vsk="el-4cb2wswhv"] {
+  text-align: justify !important;
+  height: 99px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-jvw6blxiz"]] */
+/* meta:{"page":"/paginas/genetrace/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-jvw6blxiz"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-lafufuyud"]] */
+/* meta:{"page":"/paginas/genetrace/","props":{"text-align":"justify","height":"65px","min-height":"0px"},"texture":null} */
+[data-vsk="el-lafufuyud"] {
+  text-align: justify !important;
+  height: 65px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-6qvyvybj7"]] */
+/* meta:{"page":"/paginas/genetrace/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-6qvyvybj7"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-blm4d40hj"]] */
+/* meta:{"page":"/paginas/32-segundos/","props":{"text-align":"justify","height":"92px","min-height":"0px"},"texture":null} */
+[data-vsk="el-blm4d40hj"] {
+  text-align: justify !important;
+  height: 92px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-8zu7qa1rr"]] */
+/* meta:{"page":"/paginas/32-segundos/","props":{"text-align":"justify","height":"85px","min-height":"0px"},"texture":null} */
+[data-vsk="el-8zu7qa1rr"] {
+  text-align: justify !important;
+  height: 85px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-ahb7n92ya"]] */
+/* meta:{"page":"/paginas/32-segundos/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-ahb7n92ya"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-rqo9b5fmb"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-rqo9b5fmb"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-ow82kofvg"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-ow82kofvg"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-asj298v84"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-asj298v84"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-glxk3yzjo"]] */
+/* meta:{"page":"/paginas/pixelfest/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-glxk3yzjo"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-75464sj7c"]] */
+/* meta:{"page":"/paginas/samurai-fighters/","props":{"text-align":"justify","height":"65px","min-height":"0px"},"texture":null} */
+[data-vsk="el-75464sj7c"] {
+  text-align: justify !important;
+  height: 65px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-0n26yikeg"]] */
+/* meta:{"page":"/paginas/samurai-fighters/","props":{"text-align":"justify","height":"63px","min-height":"0px"},"texture":null} */
+[data-vsk="el-0n26yikeg"] {
+  text-align: justify !important;
+  height: 63px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-by0jvylr4"]] */
+/* meta:{"page":"/paginas/samurai-fighters/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-by0jvylr4"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-6guw0438b"]] */
+/* meta:{"page":"/paginas/orinn/","props":{"grid-template-columns":"minmax(0, 54fr) minmax(0, 46fr)"},"texture":null} */
+[data-vsk="el-6guw0438b"] {
+  grid-template-columns: minmax(0, 54fr) minmax(0, 46fr) !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-rh0kiw5wb"]] */
+/* meta:{"page":"/paginas/orinn/","props":{"text-align":"justify","height":"89px","min-height":"0px"},"texture":null} */
+[data-vsk="el-rh0kiw5wb"] {
+  text-align: justify !important;
+  height: 89px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-y17u5e6lm"]] */
+/* meta:{"page":"/paginas/orinn/","props":{"text-align":"justify","height":"85px","min-height":"0px"},"texture":null} */
+[data-vsk="el-y17u5e6lm"] {
+  text-align: justify !important;
+  height: 85px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-x45jwe78p"]] */
+/* meta:{"page":"/paginas/orinn/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-x45jwe78p"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-rypm6e1gg"]] */
+/* meta:{"page":"/paginas/shoot-the-beat/","props":{"text-align":"justify","height":"98px","min-height":"0px"},"texture":null} */
+[data-vsk="el-rypm6e1gg"] {
+  text-align: justify !important;
+  height: 98px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-ipdny07w0"]] */
+/* meta:{"page":"/paginas/biografia/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-ipdny07w0"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-fwyim9ow5"]] */
+/* meta:{"page":"/paginas/biografia/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-fwyim9ow5"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-c1funev4f"]] */
+/* meta:{"page":"/paginas/biografia/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-c1funev4f"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-joyg6jqf0"]] */
+/* meta:{"page":"/paginas/biografia/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-joyg6jqf0"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-gbqzfbaki"]] */
+/* meta:{"page":"/paginas/biografia/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-gbqzfbaki"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-br6h95bph"]] */
+/* meta:{"page":"/paginas/biografia/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-br6h95bph"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-3u65iu8qx"]] */
+/* meta:{"page":"/paginas/biografia/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-3u65iu8qx"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-uejatjv0u"]] */
+/* meta:{"page":"/paginas/biografia/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-uejatjv0u"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-t5krqwsrn"]] */
+/* meta:{"page":"/paginas/biografia/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-t5krqwsrn"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-xl7eyfyqi"]] */
+/* meta:{"page":"/paginas/biografia/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-xl7eyfyqi"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-y5opf8wfs"]] */
+/* meta:{"page":"/paginas/eventos/","props":{"text-align":"justify","width":"1179px","max-width":"100%"},"texture":null} */
+[data-vsk="el-y5opf8wfs"] {
+  text-align: justify !important;
+  width: 1179px !important;
+  max-width: 100% !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-jrkxifd25"]] */
+/* meta:{"page":"/paginas/eventos/","props":{"width":"1174px","max-width":"100%"},"texture":null} */
+[data-vsk="el-jrkxifd25"] {
+  width: 1174px !important;
+  max-width: 100% !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-rdmgi86tb"]] */
+/* meta:{"page":"/paginas/eventos/","props":{"width":"1185px","max-width":"100%","text-align":"justify"},"texture":null} */
+[data-vsk="el-rdmgi86tb"] {
+  width: 1185px !important;
+  max-width: 100% !important;
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-bc37iylau"]] */
+/* meta:{"page":"/paginas/eventos/","props":{},"texture":{"enabled":true,"url":"assets/textura.webp","opacity":0.49,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-bc37iylau"] {
+  position: relative;
+}
+[data-vsk="el-bc37iylau"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-bc37iylau"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.49;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-zh2iwkzii"]] */
+/* meta:{"page":"/paginas/eventos/","props":{},"texture":{"enabled":true,"url":"assets/textura-antigua.webp","opacity":0.27,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-zh2iwkzii"] {
+  position: relative;
+}
+[data-vsk="el-zh2iwkzii"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-zh2iwkzii"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura-antigua.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.27;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-pmlzff7r4"]] */
+/* meta:{"page":"/paginas/eventos/","props":{},"texture":{"enabled":true,"url":"assets/textura.webp","opacity":0.27,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-pmlzff7r4"] {
+  position: relative;
+}
+[data-vsk="el-pmlzff7r4"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-pmlzff7r4"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.27;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-3l6y4ha6u"]] */
+/* meta:{"page":"/paginas/eventos/","props":{},"texture":{"enabled":true,"url":"assets/textura-antigua.webp","opacity":0.27,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-3l6y4ha6u"] {
+  position: relative;
+}
+[data-vsk="el-3l6y4ha6u"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-3l6y4ha6u"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura-antigua.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.27;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-jhym1gc3k"]] */
+/* meta:{"page":"/paginas/eventos/","props":{},"texture":{"enabled":true,"url":"assets/textura.webp","opacity":0.27,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-jhym1gc3k"] {
+  position: relative;
+}
+[data-vsk="el-jhym1gc3k"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-jhym1gc3k"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.27;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-akxfcg6dp"]] */
+/* meta:{"page":"/index.html","props":{"width":"165px","max-width":"100%"},"texture":null} */
+[data-vsk="el-akxfcg6dp"] {
+  width: 165px !important;
+  max-width: 100% !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-4s1tmgdfc"]] */
+/* meta:{"page":"/paginas/samurai-fighters/","props":{"width":"860px","max-width":"100%","height":"286px","min-height":"0px"},"texture":null} */
+[data-vsk="el-4s1tmgdfc"] {
+  width: 860px !important;
+  max-width: 100% !important;
+  height: 286px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-eohc0ykh9"]] */
+/* meta:{"page":"/paginas/shoot-the-beat/","props":{"height":"325px","min-height":"0px"},"texture":null} */
+[data-vsk="el-eohc0ykh9"] {
+  height: 325px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-n2c503x3l"]] */
+/* meta:{"page":"/paginas/the-journey-of-migas/","props":{"height":"332px","min-height":"0px"},"texture":null} */
+[data-vsk="el-n2c503x3l"] {
+  height: 332px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-sd2drjcjb"]] */
+/* meta:{"page":"/paginas/genetrace/","props":{"width":"1012px","max-width":"100%","height":"316px","min-height":"0px"},"texture":null} */
+[data-vsk="el-sd2drjcjb"] {
+  width: 1012px !important;
+  max-width: 100% !important;
+  height: 316px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-ees1asr69"]] */
+/* meta:{"page":"/paginas/32-segundos/","props":{"height":"307px","min-height":"0px"},"texture":null} */
+[data-vsk="el-ees1asr69"] {
+  height: 307px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-yctzlckka"]] */
+/* meta:{"page":"/paginas/orinn/","props":{"height":"329px","min-height":"0px"},"texture":null} */
+[data-vsk="el-yctzlckka"] {
+  height: 329px !important;
+  min-height: 0px !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-c8wb5pc07"]] */
+/* meta:{"page":"/paginas/eventos/","props":{},"texture":{"enabled":true,"url":"assets/textura-antigua.webp","opacity":0.21,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-c8wb5pc07"] {
+  position: relative;
+}
+[data-vsk="el-c8wb5pc07"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-c8wb5pc07"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura-antigua.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.21;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-mhk7xfw47"]] */
+/* meta:{"page":"/paginas/eventos/","props":{},"texture":{"enabled":true,"url":"assets/textura-antigua.webp","opacity":0.21,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-mhk7xfw47"] {
+  position: relative;
+}
+[data-vsk="el-mhk7xfw47"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-mhk7xfw47"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura-antigua.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.21;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-usp7grxej"]] */
+/* meta:{"page":"/paginas/eventos/","props":{},"texture":{"enabled":true,"url":"assets/textura-antigua.webp","opacity":0.21,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-usp7grxej"] {
+  position: relative;
+}
+[data-vsk="el-usp7grxej"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-usp7grxej"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura-antigua.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.21;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-4v1u0vyyv"]] */
+/* meta:{"page":"/paginas/eventos/","props":{"width":"814px","max-width":"100%"},"texture":{"enabled":true,"url":"assets/textura-antigua.webp","opacity":0.21,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-4v1u0vyyv"] {
+  position: relative;
+  width: 814px !important;
+  max-width: 100% !important;
+}
+[data-vsk="el-4v1u0vyyv"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-4v1u0vyyv"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura-antigua.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.21;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-m4nikflc9"]] */
+/* meta:{"page":"/paginas/eventos/","props":{},"texture":{"enabled":true,"url":"assets/textura-antigua.webp","opacity":0.29,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-m4nikflc9"] {
+  position: relative;
+}
+[data-vsk="el-m4nikflc9"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-m4nikflc9"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura-antigua.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.29;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-77dfog9e5"]] */
+/* meta:{"page":"/paginas/eventos/","props":{},"texture":{"enabled":true,"url":"assets/textura-antigua.webp","opacity":0.15,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-77dfog9e5"] {
+  position: relative;
+}
+[data-vsk="el-77dfog9e5"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-77dfog9e5"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura-antigua.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.15;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-r9pfnzgq4"]] */
+/* meta:{"page":"/paginas/apps/","props":{},"texture":{"enabled":true,"url":"assets/textura-antigua.webp","opacity":0.39,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-r9pfnzgq4"] {
+  position: relative;
+}
+[data-vsk="el-r9pfnzgq4"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-r9pfnzgq4"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura-antigua.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.39;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-4o4nt4lo7"]] */
+/* meta:{"page":"/paginas/apps/","props":{},"texture":{"enabled":true,"url":"assets/textura-antigua.webp","opacity":0.39,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-4o4nt4lo7"] {
+  position: relative;
+}
+[data-vsk="el-4o4nt4lo7"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-4o4nt4lo7"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura-antigua.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.39;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-q9j4k6n6p"]] */
+/* meta:{"page":"/paginas/apps/","props":{},"texture":{"enabled":true,"url":"assets/textura-antigua.webp","opacity":0.39,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-q9j4k6n6p"] {
+  position: relative;
+}
+[data-vsk="el-q9j4k6n6p"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-q9j4k6n6p"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura-antigua.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.39;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-un9gasoya"]] */
+/* meta:{"page":"/paginas/apps/","props":{},"texture":{"enabled":true,"url":"assets/textura-antigua.webp","opacity":0.39,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-un9gasoya"] {
+  position: relative;
+}
+[data-vsk="el-un9gasoya"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-un9gasoya"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura-antigua.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.39;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-vs7960raa"]] */
+/* meta:{"page":"/paginas/apps/","props":{},"texture":{"enabled":true,"url":"assets/textura-antigua.webp","opacity":0.39,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-vs7960raa"] {
+  position: relative;
+}
+[data-vsk="el-vs7960raa"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-vs7960raa"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura-antigua.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.39;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-ne18uhsjm"]] */
+/* meta:{"page":"/paginas/apps/","props":{},"texture":{"enabled":true,"url":"assets/textura-antigua.webp","opacity":0.39,"size":"760px","bgColor":"","fixed":true}} */
+[data-vsk="el-ne18uhsjm"] {
+  position: relative;
+}
+[data-vsk="el-ne18uhsjm"] > * {
+  position: relative;
+  z-index: 1;
+}
+[data-vsk="el-ne18uhsjm"]::before {
+  content: '';
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  background-image: url('../assets/textura-antigua.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  background-attachment: fixed;
+  opacity: 0.39;
+  pointer-events: none;
+  z-index: 0;
+}
+/* [/vsk-rule] */
