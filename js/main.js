@@ -1313,8 +1313,6 @@ function initEventsCarousel() {
 
   let slideIndex = 0;
   let autoPlayTimer = null;
-  let settleTimer = null;
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function syncCaptionContent(slide) {
     if (!captionCard || !slide) return;
@@ -1341,48 +1339,23 @@ function initEventsCarousel() {
     });
   }
 
-  function revealActiveCaption() {
-    if (settleTimer) {
-      clearTimeout(settleTimer);
-      settleTimer = null;
-    }
-    syncCaptionContent(slides[slideIndex]);
-    if (captionCard) {
-      captionCard.classList.add('is-caption-visible');
-    }
-  }
-
-  track.addEventListener('transitionend', (e) => {
-    if (e.target === track && e.propertyName === 'transform') {
-      revealActiveCaption();
-    }
-  });
-
   function goToSlide(index) {
     if (index < 0) index = slides.length - 1;
     if (index >= slides.length) index = 0;
     if (index === slideIndex) return;
     slideIndex = index;
 
-    if (settleTimer) clearTimeout(settleTimer);
-    if (captionCard) captionCard.classList.remove('is-caption-visible');
-
     slides.forEach((s, i) => {
       s.classList.toggle('active', i === slideIndex);
     });
 
     track.style.transform = `translateX(-${slideIndex * 100}%)`;
+    syncCaptionContent(slides[slideIndex]);
 
     if (dotsContainer) {
       dotsContainer.querySelectorAll('.events-dot').forEach((d, i) => {
         d.classList.toggle('active', i === slideIndex);
       });
-    }
-
-    if (prefersReducedMotion) {
-      revealActiveCaption();
-    } else {
-      settleTimer = setTimeout(revealActiveCaption, 540);
     }
 
     document.dispatchEvent(new CustomEvent('events:slidechange', { detail: { index: slideIndex } }));
