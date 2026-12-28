@@ -28,6 +28,9 @@ const gameSavedSides = {
   'the-journey-of-migas': 'front'
 };
 
+const MAIN_SCRIPT_SRC = document.currentScript ? document.currentScript.src : '';
+initBrandLoader();
+
 document.addEventListener('DOMContentLoaded', () => {
   initMobileNav();
   initSingleLineTitles();
@@ -2083,5 +2086,303 @@ function initBioTimeline() {
       }
     });
   });
+}
+
+/* PANTALLA DE CARGA CON LOGO Y PARTÍCULAS (INICIO DE SESIÓN Y RECARGAS F5/CTRL+F5) */
+function initBrandLoader() {
+  const preloadingClass = 'is-site-preloading';
+  const sessionKey = 'ivanmy_loader_seen_v2';
+
+  const clearPreloading = () => {
+    document.documentElement.classList.remove(preloadingClass);
+  };
+
+  if (typeof window === 'undefined' || !document.body) {
+    clearPreloading();
+    return;
+  }
+  if (window.name === 'vsk-responsive-frame' || window.self !== window.top) {
+    clearPreloading();
+    return;
+  }
+
+  const navEntries = window.performance && window.performance.getEntriesByType
+    ? window.performance.getEntriesByType('navigation')
+    : null;
+  let navType = navEntries && navEntries[0] ? navEntries[0].type : '';
+  if (!navType && window.performance && window.performance.navigation) {
+    navType = window.performance.navigation.type === 1
+      ? 'reload'
+      : window.performance.navigation.type === 2
+        ? 'back_forward'
+        : 'navigate';
+  }
+
+  let alreadySeen = false;
+  try {
+    alreadySeen = window.sessionStorage.getItem(sessionKey) === '1';
+  } catch {
+    alreadySeen = false;
+  }
+
+  if (navType !== 'reload' && alreadySeen) {
+    clearPreloading();
+    return;
+  }
+
+  if (document.getElementById('site-brand-loader')) return;
+
+  try {
+    window.sessionStorage.setItem(sessionKey, '1');
+  } catch {
+    // Continuar sin persistencia si sessionStorage está restringido
+  }
+
+  document.documentElement.classList.add(preloadingClass);
+
+  const prefersReduced = Boolean(
+    window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  );
+
+  let logoUrl = 'assets/marca/isotipo-blanco.svg';
+  try {
+    logoUrl = new URL('../assets/marca/isotipo-blanco.svg', MAIN_SCRIPT_SRC || window.location.href).href;
+  } catch {
+    logoUrl = window.location.pathname.includes('/paginas/')
+      ? '../../assets/marca/isotipo-blanco.svg'
+      : 'assets/marca/isotipo-blanco.svg';
+  }
+
+  const loader = document.createElement('div');
+  loader.id = 'site-brand-loader';
+  loader.className = 'site-loader';
+  loader.setAttribute('data-vsk-injected', 'true');
+  loader.setAttribute('role', 'status');
+  loader.setAttribute('aria-label', 'Cargando portafolio');
+
+  const canvas = document.createElement('canvas');
+  canvas.className = 'site-loader-canvas';
+  canvas.setAttribute('aria-hidden', 'true');
+
+  const stage = document.createElement('div');
+  stage.className = 'site-loader-stage';
+
+  const emblem = document.createElement('div');
+  emblem.className = 'site-loader-emblem';
+
+  const glow = document.createElement('div');
+  glow.className = 'site-loader-glow';
+
+  const logo = document.createElement('img');
+  logo.className = 'site-loader-logo';
+  logo.src = logoUrl;
+  logo.alt = 'IvànMY';
+
+  emblem.append(glow, logo);
+
+  const meta = document.createElement('div');
+  meta.className = 'site-loader-meta';
+
+  const wordmark = document.createElement('span');
+  wordmark.className = 'site-loader-wordmark';
+  wordmark.textContent = 'IvànMY';
+
+  const line = document.createElement('div');
+  line.className = 'site-loader-line';
+  line.setAttribute('aria-hidden', 'true');
+
+  meta.append(wordmark, line);
+  stage.append(emblem, meta);
+  loader.append(canvas, stage);
+  document.body.appendChild(loader);
+
+  let rafId = 0;
+  let leaving = false;
+  let dismissed = false;
+  let minElapsed = false;
+  let windowLoaded = document.readyState === 'complete';
+
+  const ctx = !prefersReduced ? canvas.getContext('2d') : null;
+  let width = 0;
+  let height = 0;
+  let dpr = 1;
+  let startTs = performance.now();
+
+  const orbParticles = [];
+  const dustParticles = [];
+
+  function makeOrbParticle(index, total) {
+    const spread = Math.max(width, height) * 0.55;
+    const baseAngle = (index / total) * Math.PI * 2 + (Math.random() - 0.5) * 0.35;
+    const targetRadius = 78 + Math.random() * 88;
+    const tone = index % 3 === 0 ? '255, 255, 255' : index % 2 === 0 ? '245, 245, 220' : '207, 207, 194';
+    return {
+      angle: baseAngle,
+      radius: targetRadius + spread * (0.28 + Math.random() * 0.65),
+      targetRadius,
+      angularSpeed: (0.004 + Math.random() * 0.006) * (index % 2 === 0 ? 1 : -0.7),
+      size: 1.0 + Math.random() * 1.9,
+      alpha: 0.25 + Math.random() * 0.58,
+      twinkleOffset: Math.random() * Math.PI * 2,
+      tone
+    };
+  }
+
+  function makeDustParticle() {
+    const tone = Math.random() < 0.6 ? '245, 245, 220' : '207, 207, 194';
+    return {
+      x: Math.random() * width,
+      y: Math.random() * height,
+      vx: (Math.random() - 0.5) * 0.16,
+      vy: -(0.08 + Math.random() * 0.24),
+      size: 0.7 + Math.random() * 1.4,
+      alpha: 0.08 + Math.random() * 0.24,
+      phase: Math.random() * Math.PI * 2,
+      tone
+    };
+  }
+
+  function resizeCanvas() {
+    if (!ctx) return;
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    width = window.innerWidth || 1280;
+    height = window.innerHeight || 720;
+    canvas.width = Math.round(width * dpr);
+    canvas.height = Math.round(height * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+
+  if (ctx) {
+    resizeCanvas();
+    window.addEventListener('resize', resizeCanvas);
+    const orbTotal = 46;
+    for (let i = 0; i < orbTotal; i += 1) orbParticles.push(makeOrbParticle(i, orbTotal));
+    for (let i = 0; i < 32; i += 1) dustParticles.push(makeDustParticle());
+
+    const render = (now) => {
+      if (dismissed) return;
+      const elapsed = (now - startTs) / 1000;
+      ctx.clearRect(0, 0, width, height);
+
+      const rect = emblem.getBoundingClientRect();
+      const cx = rect.width ? rect.left + rect.width * 0.5 : width * 0.5;
+      const cy = rect.height ? rect.top + rect.height * 0.5 : height * 0.46;
+
+      // Bruma sutil monocromática de fondo
+      for (let i = 0; i < dustParticles.length; i += 1) {
+        const d = dustParticles[i];
+        d.phase += 0.02;
+        d.x += d.vx;
+        d.y += d.vy;
+        if (d.y < -10) {
+          d.y = height + 10;
+          d.x = Math.random() * width;
+        }
+        const a = d.alpha * (0.55 + 0.45 * Math.sin(d.phase));
+        ctx.beginPath();
+        ctx.arc(d.x, d.y, d.size, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(${d.tone}, ${a})`;
+        ctx.fill();
+      }
+
+      // Aros geométricos finos alrededor del logo (sin estilo spinner)
+      const dialRadius = Math.max(58, rect.width * 0.44);
+      ctx.save();
+      ctx.translate(cx, cy);
+
+      ctx.rotate(elapsed * 0.28);
+      ctx.strokeStyle = 'rgba(245, 245, 220, 0.24)';
+      ctx.lineWidth = 1;
+      for (let seg = 0; seg < 3; seg += 1) {
+        const startA = seg * ((Math.PI * 2) / 3) + 0.18;
+        ctx.beginPath();
+        ctx.arc(0, 0, dialRadius, startA, startA + 1.45);
+        ctx.stroke();
+      }
+
+      ctx.rotate(-elapsed * 0.46);
+      ctx.strokeStyle = 'rgba(245, 245, 220, 0.14)';
+      ctx.setLineDash([2, 8]);
+      ctx.beginPath();
+      ctx.arc(0, 0, dialRadius + 14, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.restore();
+
+      // Partículas orbitales que convergen hacia el emblema
+      for (let i = 0; i < orbParticles.length; i += 1) {
+        const p = orbParticles[i];
+        p.angle += p.angularSpeed;
+
+        if (leaving) {
+          p.radius += 7.5;
+        } else {
+          p.radius += (p.targetRadius - p.radius) * 0.042;
+        }
+
+        const breathe = Math.sin(elapsed * 1.4 + p.twinkleOffset) * 5;
+        const r = p.radius + breathe;
+        const x = cx + Math.cos(p.angle) * r;
+        const y = cy + Math.sin(p.angle) * r;
+        const tw = 0.55 + 0.45 * Math.sin(elapsed * 2.4 + p.twinkleOffset);
+        const alpha = Math.max(0, p.alpha * tw * (leaving ? 0.55 : 1));
+
+        ctx.beginPath();
+        ctx.arc(x, y, p.size * 2.5, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(${p.tone}, ${alpha * 0.16})`;
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.arc(x, y, p.size, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(${p.tone}, ${alpha})`;
+        ctx.fill();
+      }
+
+      rafId = window.requestAnimationFrame(render);
+    };
+
+    rafId = window.requestAnimationFrame(render);
+  }
+
+  let safetyTimer = 0;
+
+  function onKeySkip(e) {
+    if (e.key === 'Escape') dismiss();
+  }
+
+  function dismiss() {
+    if (leaving || dismissed) return;
+    leaving = true;
+    window.clearTimeout(safetyTimer);
+    window.removeEventListener('keydown', onKeySkip);
+    window.removeEventListener('resize', resizeCanvas);
+    clearPreloading();
+    loader.classList.add('is-leaving');
+    window.setTimeout(() => {
+      dismissed = true;
+      if (rafId) window.cancelAnimationFrame(rafId);
+      loader.remove();
+    }, 700);
+  }
+
+  function tryDismiss() {
+    if (windowLoaded && minElapsed) dismiss();
+  }
+
+  window.setTimeout(() => {
+    minElapsed = true;
+    tryDismiss();
+  }, prefersReduced ? 400 : 2150);
+
+  if (!windowLoaded) {
+    window.addEventListener('load', () => {
+      windowLoaded = true;
+      tryDismiss();
+    }, { once: true });
+  }
+
+  loader.addEventListener('click', dismiss);
+  window.addEventListener('keydown', onKeySkip);
+  safetyTimer = window.setTimeout(dismiss, 4500);
 }
 

@@ -816,10 +816,10 @@
 /* [/vsk-rule] */
 
 /* [vsk-rule:[data-vsk="el-thfyqn84s"]] */
-/* meta:{"page":"/paginas/shoot-the-beat/","props":{"text-align":"justify","height":"65px","min-height":"0px"},"texture":null} */
+/* meta:{"page":"/paginas/shoot-the-beat/","props":{"text-align":"justify","height":"85px","min-height":"0px"},"texture":null} */
 [data-vsk="el-thfyqn84s"] {
   text-align: justify !important;
-  height: 65px !important;
+  height: 85px !important;
   min-height: 0px !important;
 }
 /* [/vsk-rule] */
@@ -848,20 +848,22 @@
 /* [/vsk-rule] */
 
 /* [vsk-rule:[data-vsk="el-06evjshik"]] */
-/* meta:{"page":"/paginas/the-journey-of-migas/","props":{"text-align":"justify","height":"69px","min-height":"0px"},"texture":null} */
+/* meta:{"page":"/paginas/the-journey-of-migas/","props":{"text-align":"justify","height":"63px","min-height":"0px"},"texture":null} */
 [data-vsk="el-06evjshik"] {
   text-align: justify !important;
-  height: 69px !important;
+  height: 63px !important;
   min-height: 0px !important;
 }
 /* [/vsk-rule] */
 
 /* [vsk-rule:[data-vsk="el-ami2vuihr"]] */
-/* meta:{"page":"/paginas/the-journey-of-migas/","props":{"text-align":"justify","height":"117px","min-height":"0px"},"texture":null} */
+/* meta:{"page":"/paginas/the-journey-of-migas/","props":{"text-align":"justify","height":"106px","min-height":"0px","position":"relative","top":"-5px"},"texture":null} */
 [data-vsk="el-ami2vuihr"] {
   text-align: justify !important;
-  height: 117px !important;
+  height: 106px !important;
   min-height: 0px !important;
+  position: relative !important;
+  top: -5px !important;
 }
 /* [/vsk-rule] */
 
@@ -873,10 +875,10 @@
 /* [/vsk-rule] */
 
 /* [vsk-rule:[data-vsk="el-4cb2wswhv"]] */
-/* meta:{"page":"/paginas/genetrace/","props":{"text-align":"justify","height":"99px","min-height":"0px"},"texture":null} */
+/* meta:{"page":"/paginas/genetrace/","props":{"text-align":"justify","height":"108px","min-height":"0px"},"texture":null} */
 [data-vsk="el-4cb2wswhv"] {
   text-align: justify !important;
-  height: 99px !important;
+  height: 108px !important;
   min-height: 0px !important;
 }
 /* [/vsk-rule] */
@@ -889,18 +891,22 @@
 /* [/vsk-rule] */
 
 /* [vsk-rule:[data-vsk="el-lafufuyud"]] */
-/* meta:{"page":"/paginas/genetrace/","props":{"text-align":"justify","height":"65px","min-height":"0px"},"texture":null} */
+/* meta:{"page":"/paginas/genetrace/","props":{"text-align":"justify","height":"75px","min-height":"0px","position":"relative","top":"-12px"},"texture":null} */
 [data-vsk="el-lafufuyud"] {
   text-align: justify !important;
-  height: 65px !important;
+  height: 75px !important;
   min-height: 0px !important;
+  position: relative !important;
+  top: -12px !important;
 }
 /* [/vsk-rule] */
 
 /* [vsk-rule:[data-vsk="el-6qvyvybj7"]] */
-/* meta:{"page":"/paginas/genetrace/","props":{"text-align":"justify"},"texture":null} */
+/* meta:{"page":"/paginas/genetrace/","props":{"text-align":"justify","position":"relative","top":"-10px"},"texture":null} */
 [data-vsk="el-6qvyvybj7"] {
   text-align: justify !important;
+  position: relative !important;
+  top: -10px !important;
 }
 /* [/vsk-rule] */
 
@@ -937,16 +943,22 @@
 /* [/vsk-rule] */
 
 /* [vsk-rule:[data-vsk="el-ow82kofvg"]] */
-/* meta:{"page":"/paginas/pixelfest/","props":{"text-align":"justify"},"texture":null} */
+/* meta:{"page":"/paginas/pixelfest/","props":{"text-align":"justify","height":"140px","min-height":"0px","position":"relative","top":"4px"},"texture":null} */
 [data-vsk="el-ow82kofvg"] {
   text-align: justify !important;
+  height: 140px !important;
+  min-height: 0px !important;
+  position: relative !important;
+  top: 4px !important;
 }
 /* [/vsk-rule] */
 
 /* [vsk-rule:[data-vsk="el-asj298v84"]] */
-/* meta:{"page":"/paginas/pixelfest/","props":{"text-align":"justify"},"texture":null} */
+/* meta:{"page":"/paginas/pixelfest/","props":{"text-align":"justify","height":"87px","min-height":"0px"},"texture":null} */
 [data-vsk="el-asj298v84"] {
   text-align: justify !important;
+  height: 87px !important;
+  min-height: 0px !important;
 }
 /* [/vsk-rule] */
 
@@ -1015,10 +1027,10 @@
 /* [/vsk-rule] */
 
 /* [vsk-rule:[data-vsk="el-rypm6e1gg"]] */
-/* meta:{"page":"/paginas/shoot-the-beat/","props":{"text-align":"justify","height":"98px","min-height":"0px"},"texture":null} */
+/* meta:{"page":"/paginas/shoot-the-beat/","props":{"text-align":"justify","height":"89px","min-height":"0px"},"texture":null} */
 [data-vsk="el-rypm6e1gg"] {
   text-align: justify !important;
-  height: 98px !important;
+  height: 89px !important;
   min-height: 0px !important;
 }
 /* [/vsk-rule] */
@@ -1637,5 +1649,19 @@
   opacity: 0.39;
   pointer-events: none;
   z-index: 0;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-xbp5hh2g2"]] */
+/* meta:{"page":"/paginas/apps/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-xbp5hh2g2"] {
+  text-align: justify !important;
+}
+/* [/vsk-rule] */
+
+/* [vsk-rule:[data-vsk="el-9w65toxvd"]] */
+/* meta:{"page":"/paginas/apps/","props":{"text-align":"justify"},"texture":null} */
+[data-vsk="el-9w65toxvd"] {
+  text-align: justify !important;
 }
 /* [/vsk-rule] */

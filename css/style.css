@@ -6536,3 +6536,313 @@ body.app-modal-open {
   }
 }
 /* === FIN MEJORAS RESPONSIVE === */
+
+/* === PANTALLA DE CARGA CON LOGO Y PARTÍCULAS === */
+html.is-site-preloading,
+html.is-site-preloading body {
+  overflow: hidden !important;
+  background: #09090b !important;
+}
+
+html.is-site-preloading body > *:not(#site-brand-loader) {
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+.site-loader {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  z-index: 99999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #09090b;
+  background-image: radial-gradient(circle at 50% 47%, #1c1c21 0%, #101014 48%, #070709 100%);
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  user-select: none;
+  overflow: hidden;
+  transition:
+    opacity 0.68s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.68s cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0.68s ease;
+}
+
+.site-loader.is-leaving {
+  opacity: 0;
+  visibility: hidden;
+  transform: scale(1.02);
+  pointer-events: none;
+}
+
+.site-loader-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.site-loader-stage {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 28px;
+}
+
+.site-loader-emblem {
+  position: relative;
+  width: clamp(128px, 17vw, 176px);
+  height: clamp(128px, 17vw, 176px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.site-loader-glow {
+  position: absolute;
+  inset: 6px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(245, 245, 220, 0.14) 0%, rgba(245, 245, 220, 0.04) 48%, transparent 72%);
+  animation: siteLoaderAura 2.6s ease-in-out infinite;
+}
+
+.site-loader-logo {
+  position: relative;
+  z-index: 2;
+  width: clamp(58px, 8.5vw, 78px);
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 12px 26px rgba(0, 0, 0, 0.88)) drop-shadow(0 0 22px rgba(245, 245, 220, 0.22));
+  animation: siteLoaderLogoReveal 1.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.site-loader-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 11px;
+}
+
+.site-loader-wordmark {
+  font-family: var(--font-serif);
+  font-size: clamp(0.92rem, 1.15vw, 1.1rem);
+  font-weight: 700;
+  letter-spacing: 0.42em;
+  text-indent: 0.42em;
+  text-transform: uppercase;
+  color: var(--blanco-pastel);
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.9);
+  animation: siteLoaderWordReveal 1.4s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+}
+
+.site-loader-line {
+  width: clamp(92px, 14vw, 148px);
+  height: 1px;
+  background: rgba(245, 245, 220, 0.16);
+  position: relative;
+  overflow: hidden;
+  border-radius: 999px;
+}
+
+.site-loader-line::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(245, 245, 220, 0.95), transparent);
+  transform-origin: center;
+  animation: siteLoaderLineFill 2.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes siteLoaderLogoReveal {
+  0% {
+    opacity: 0;
+    transform: scale(0.84) translateY(8px);
+    filter: drop-shadow(0 0 0 rgba(0, 0, 0, 0));
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+    filter: drop-shadow(0 12px 26px rgba(0, 0, 0, 0.88)) drop-shadow(0 0 22px rgba(245, 245, 220, 0.22));
+  }
+}
+
+@keyframes siteLoaderWordReveal {
+  0% {
+    opacity: 0;
+    letter-spacing: 0.24em;
+    text-indent: 0.24em;
+    transform: translateY(6px);
+  }
+  100% {
+    opacity: 0.94;
+    letter-spacing: 0.42em;
+    text-indent: 0.42em;
+    transform: translateY(0);
+  }
+}
+
+@keyframes siteLoaderAura {
+  0%, 100% {
+    opacity: 0.7;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes siteLoaderLineFill {
+  0% {
+    transform: scaleX(0);
+    opacity: 0.3;
+  }
+  100% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-loader-glow,
+  .site-loader-logo,
+  .site-loader-wordmark,
+  .site-loader-line::after {
+    animation: none;
+  }
+}
+
+/* Textura cohesiva en tarjetas de apps secundarias */
+.app-feature-tile--textured {
+  position: relative;
+  overflow: hidden;
+}
+
+.app-feature-tile--textured::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('../assets/textura-antigua.webp');
+  background-size: 760px 760px;
+  background-position: center top;
+  background-repeat: repeat;
+  opacity: 0.32;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.app-feature-tile--textured > * {
+  position: relative;
+  z-index: 1;
+}
+
+.app-visual-triptych {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  width: min(100%, 340px);
+}
+
+.app-visual-frame.app-visual-frame--brand {
+  padding: 20px 22px;
+  gap: 14px;
+}
+
+.app-visual-frame.app-visual-frame--brand img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.app-visual-frame.app-visual-frame--brand .app-visual-brand-banner {
+  width: min(100%, 270px);
+  max-height: 74px;
+  object-fit: contain;
+}
+
+.app-visual-frame.app-visual-frame--brand .app-visual-chip-card img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.app-visual-frame.app-visual-frame--brand .app-visual-android-icon {
+  width: clamp(92px, 11vw, 118px);
+  height: clamp(92px, 11vw, 118px);
+  border-radius: 24px;
+  border: 1px solid rgba(245, 245, 220, 0.22);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.65), 0 0 24px rgba(2, 139, 45, 0.18);
+  object-fit: cover;
+}
+
+.app-visual-chip-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 14px 8px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(245, 245, 220, 0.14);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.app-band:hover .app-visual-chip-card {
+  border-color: rgba(2, 139, 45, 0.45);
+}
+
+.app-band--static {
+  cursor: default;
+}
+
+.app-band--static:hover,
+.app-band--static:focus-visible {
+  background: var(--bg-main);
+  border-top-color: transparent;
+  border-bottom-color: var(--border-light);
+  box-shadow: none;
+}
+
+.app-band--static:nth-child(even):hover,
+.app-band--static:nth-child(even):focus-visible {
+  background: #1a1a1c;
+  box-shadow: none;
+}
+
+.app-band--static:hover::after,
+.app-band--static:focus-visible::after {
+  opacity: 0;
+}
+
+.app-band--static:hover .app-band-copy,
+.app-band--static:nth-child(even):hover .app-band-copy {
+  transform: none;
+}
+
+.app-band--static:hover .app-visual-frame,
+.app-band--static:nth-child(even):hover .app-visual-frame {
+  transform: none;
+  border-color: rgba(245, 245, 220, 0.22);
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.48);
+}
+
+.app-visual-chip-card span {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--blanco-pastel);
+}
+/* === FIN PANTALLA DE CARGA Y APPS === */
