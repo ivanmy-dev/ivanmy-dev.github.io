@@ -1389,6 +1389,16 @@ button {
   height: 167px;
 }
 
+.itch-widget-slot--wide .itch-widget-frame--desktop.itch-widget-frame--bordered {
+  width: min(100%, 554px);
+  height: 169px;
+}
+
+.itch-widget-slot--wide .itch-widget-frame--mobile.itch-widget-frame--bordered {
+  width: 210px;
+  height: 169px;
+}
+
 @media (max-width: 619.98px), (max-width: 1199.98px) and (orientation: portrait) {
   .itch-widget-slot--wide .itch-widget-frame--desktop {
     display: none;
