@@ -629,12 +629,12 @@ button {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse 52% 58% at 13% 82%, rgba(5, 34, 15, 0.90) 0%, rgba(4, 24, 11, 0.66) 54%, transparent 100%),
+    radial-gradient(ellipse 46% 52% at 13% 82%, rgba(6, 28, 13, 0.77) 0%, rgba(5, 22, 10, 0.43) 54%, transparent 100%),
     linear-gradient(
       to top,
-      rgba(5, 30, 13, 0.88) 0%,
-      rgba(4, 24, 10, 0.54) 30%,
-      rgba(4, 24, 10, 0) 54%
+      rgba(5, 22, 10, 0.65) 0%,
+      rgba(5, 22, 10, 0.33) 26%,
+      rgba(5, 22, 10, 0) 46%
     );
   pointer-events: none;
   z-index: 4;
@@ -734,8 +734,8 @@ button {
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background: rgba(8, 46, 20, 0.90);
-  border: 1px solid rgba(2, 140, 45, 0.78);
+  background: rgba(17, 17, 17, 0.72);
+  border: 1px solid var(--accent-soft);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
@@ -755,11 +755,11 @@ button {
 
 .events-slider-arrow:hover,
 .events-slider-arrow:focus-visible {
-  background: #028C2D;
-  color: #ffffff;
-  border-color: #39d36a;
+  background: rgba(26, 26, 26, 0.90);
+  color: var(--accent);
+  border-color: var(--accent);
   transform: translateY(-50%) scale(1.08);
-  box-shadow: 0 8px 22px rgba(2, 140, 45, 0.42);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.55);
 }
 
 .events-slider-arrow.prev {
@@ -780,8 +780,8 @@ button {
   gap: 8px;
   padding: 8px 14px;
   border-radius: 999px;
-  background: rgba(8, 46, 20, 0.90);
-  border: 1px solid rgba(2, 140, 45, 0.78);
+  background: rgba(17, 17, 17, 0.72);
+  border: 1px solid var(--accent-soft);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
@@ -792,7 +792,7 @@ button {
   width: 8px;
   height: 8px;
   border-radius: 999px;
-  background: rgba(245, 245, 220, 0.46);
+  background: rgba(245, 245, 220, 0.38);
   border: none;
   cursor: pointer;
   transition: all 0.25s ease;
@@ -800,13 +800,12 @@ button {
 }
 
 .events-dot:hover {
-  background: rgba(245, 245, 220, 0.86);
+  background: rgba(245, 245, 220, 0.72);
 }
 
 .events-dot.active {
   width: 24px;
-  background: var(--blanco-pastel);
-  box-shadow: 0 0 10px rgba(57, 211, 106, 0.55);
+  background: var(--accent);
 }
 
 /* FOOTER */
@@ -853,18 +852,18 @@ button {
   min-height: auto;
   padding: 6px 14px;
   border-radius: 999px;
-  background: rgba(8, 46, 20, 0.90);
-  border: 1px solid rgba(2, 140, 45, 0.78);
+  background: rgba(17, 17, 17, 0.72);
+  border: 1px solid var(--accent-soft);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
-  color: rgba(245, 245, 220, 0.92);
+  color: rgba(245, 245, 220, 0.88);
   font-size: 0.76rem;
 }
 
 .events-banner-section .footer-links {
-  background: rgba(8, 46, 20, 0.90);
-  border-color: rgba(2, 140, 45, 0.78);
+  background: rgba(17, 17, 17, 0.72);
+  border-color: var(--accent-soft);
 }
 
 .events-banner-section .footer-link {
@@ -5449,12 +5448,12 @@ body.app-modal-open {
 
   .events-slider::after {
     background:
-      radial-gradient(ellipse 95% 60% at 50% 76%, rgba(5, 34, 15, 0.92) 0%, rgba(4, 24, 10, 0.68) 58%, transparent 100%),
+      radial-gradient(ellipse 90% 56% at 50% 76%, rgba(6, 28, 13, 0.73) 0%, rgba(5, 22, 10, 0.41) 56%, transparent 100%),
       linear-gradient(
         to top,
-        rgba(5, 30, 13, 0.94) 0%,
-        rgba(4, 24, 10, 0.62) 40%,
-        rgba(4, 24, 10, 0) 66%
+        rgba(5, 22, 10, 0.71) 0%,
+        rgba(5, 22, 10, 0.37) 34%,
+        rgba(5, 22, 10, 0) 58%
       );
   }
 
@@ -5467,10 +5466,10 @@ body.app-modal-open {
     max-width: 370px;
     padding: 15px 18px 16px;
     border-left: none;
-    border: 1px solid rgba(2, 140, 45, 0.72);
+    border: 1px solid rgba(245, 245, 220, 0.14);
     border-top: 3px solid var(--accent);
     border-radius: 16px;
-    background: rgba(8, 42, 18, 0.90);
+    background: rgba(17, 17, 17, 0.78);
     backdrop-filter: blur(8px);
     box-shadow: 0 14px 32px rgba(0, 0, 0, 0.55);
     align-items: center;
