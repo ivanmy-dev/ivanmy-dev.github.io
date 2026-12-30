@@ -6861,139 +6861,92 @@ html.is-site-preloading body > *:not(#site-brand-loader) {
 }
 /* === FIN PANTALLA DE CARGA Y APPS === */
 
-/* === PÁGINA DEDICADA DE PRIVACIDAD DE APPS (S-BONE) === */
-.subpage-main--legal {
-  position: relative;
-  flex: 1;
-  width: 100%;
-  margin-top: var(--header-height);
-  padding: clamp(28px, 3.8dvh, 48px) 24px 72px;
-  background: var(--bg-main);
-  overflow-x: clip;
-}
-
-.subpage-main--legal::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-image: url('../assets/textura.webp?v=3');
-  background-size: 760px 760px;
-  background-position: center top;
-  background-repeat: repeat;
-  background-attachment: fixed;
-  opacity: 0.42;
-  pointer-events: none;
-  z-index: 0;
-}
-
-.subpage-main--legal .subpage-container {
-  position: relative;
-  z-index: 1;
-}
-
-.subpage-main--legal .breadcrumb-back {
-  margin-bottom: clamp(22px, 3dvh, 36px);
-}
-
-.legal-hero {
-  padding-bottom: clamp(28px, 4dvh, 44px);
-  border-bottom: 1px solid var(--border-light);
-}
-
-.legal-hero .project-title {
-  font-size: clamp(1.85rem, 3.4vw, 2.9rem);
+/* === PÁGINA DEDICADA DE S-BONE Y PRIVACIDAD === */
+.legal-hero-summary {
+  gap: 18px;
 }
 
 .legal-hero-subtitle {
-  font-size: clamp(0.95rem, 0.35vw + 0.84rem, 1.08rem);
-  font-weight: 600;
-  letter-spacing: 0.06em;
+  font-size: clamp(0.84rem, 0.25vw + 0.78rem, 0.96rem);
+  font-weight: 700;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: #39d36a;
 }
 
-.legal-visual-card {
-  width: min(100%, 340px);
-  padding: 26px 22px;
-  border-radius: 16px;
-  background: radial-gradient(circle at 30% 25%, rgba(2, 139, 45, 0.14), rgba(14, 14, 17, 0.94) 72%);
-  border: 1px solid rgba(245, 245, 220, 0.16);
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+.legal-hero-visual {
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  gap: 14px;
+}
+
+.legal-hero-visual .app-visual-frame {
+  width: min(100%, 420px);
+  aspect-ratio: 4 / 3;
+}
+
+.legal-hero-caption {
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--text-muted);
   text-align: center;
+  max-width: 28ch;
 }
 
-.legal-visual-icon {
-  width: 108px;
-  height: 108px;
-  border-radius: 24px;
-  border: 1px solid rgba(245, 245, 220, 0.22);
-  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.65), 0 0 24px rgba(2, 139, 45, 0.18);
-  object-fit: cover;
-  display: block;
+.legal-dossier-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px 24px;
+  padding: clamp(20px, 2.6vw, 30px) clamp(22px, 3vw, 34px);
+  background: #141416;
+  border-bottom: 1px solid var(--border-light);
 }
 
-.legal-sections {
+.legal-dossier-title-wrap {
   display: flex;
   flex-direction: column;
-  gap: 18px;
-  padding-top: clamp(28px, 4dvh, 42px);
+  gap: 6px;
 }
 
-.legal-grid {
+.legal-dossier-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 2.1vw, 1.9rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--blanco-pastel);
+  line-height: 1.15;
+}
+
+.legal-dossier-lead {
+  font-size: 0.94rem;
+  line-height: 1.58;
+  color: var(--text-muted);
+  max-width: 66ch;
+}
+
+.legal-bento {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
 }
 
-.legal-card {
-  position: relative;
-  overflow: hidden;
-  background: var(--bg-dark);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 14px;
-  padding: 24px 26px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.legal-card::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-image: url('../assets/textura-antigua.webp');
-  background-size: 760px 760px;
-  background-position: center top;
-  background-repeat: repeat;
-  background-attachment: fixed;
-  opacity: 0.14;
-  pointer-events: none;
-  z-index: 0;
-}
-
-.legal-card > * {
-  position: relative;
-  z-index: 1;
-}
-
-.legal-card--highlight {
-  border-color: var(--accent-soft);
+.legal-bento-card {
+  height: 100%;
+  justify-content: flex-start;
 }
 
 .legal-scope-list {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 11px;
+  margin-top: 4px;
 }
 
 .legal-scope-item {
-  padding: 14px 16px;
+  padding: 13px 15px;
   border-radius: 10px;
   background: rgba(255, 255, 255, 0.03);
   border: 1px solid var(--border-light);
@@ -7012,7 +6965,7 @@ html.is-site-preloading body > *:not(#site-brand-loader) {
   border: 1px solid var(--accent-soft);
   color: var(--blanco-pastel);
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 0.8rem;
+  font-size: 0.79rem;
   line-height: 1.4;
   overflow-wrap: anywhere;
 }
@@ -7028,51 +6981,46 @@ html.is-site-preloading body > *:not(#site-brand-loader) {
   overflow-wrap: anywhere;
 }
 
-.legal-meta-grid {
+.legal-contact-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
-  padding-top: 6px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 4px;
 }
 
-.legal-meta-item {
-  padding: 14px 16px;
+.legal-contact-tile {
+  padding: 12px 14px;
   border-radius: 10px;
-  background: rgba(255, 255, 255, 0.025);
+  background: rgba(255, 255, 255, 0.03);
   border: 1px solid var(--border-light);
   display: flex;
   flex-direction: column;
   gap: 4px;
 }
 
+.legal-contact-tile--wide {
+  grid-column: 1 / -1;
+}
+
+.legal-contact-tile .spec-value {
+  overflow-wrap: anywhere;
+}
+
 @media (max-width: 991.98px) {
-  .legal-grid,
-  .legal-meta-grid {
+  .legal-bento {
     grid-template-columns: 1fr;
-  }
-
-  .legal-hero {
-    text-align: left;
-  }
-
-  .legal-visual-card {
-    margin: 0 auto;
   }
 }
 
 @media (max-width: 575.98px) {
-  .subpage-main--legal {
-    padding: 22px 16px 56px;
+  .legal-contact-grid {
+    grid-template-columns: 1fr;
   }
 
-  .legal-card {
-    padding: 18px 16px;
-  }
-
-  .legal-hero .project-actions .btn-primary,
-  .legal-hero .project-actions .btn-secondary {
+  .project-hero .project-actions .btn-primary,
+  .project-hero .project-actions .btn-secondary {
     flex: 1 1 100%;
     justify-content: center;
   }
 }
-/* === FIN PÁGINA DEDICADA DE PRIVACIDAD DE APPS === */
+/* === FIN PÁGINA DEDICADA DE S-BONE Y PRIVACIDAD === */
