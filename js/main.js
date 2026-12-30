@@ -2079,6 +2079,12 @@ function initBrandLoader() {
     return;
   }
 
+  const pathLower = (window.location && window.location.pathname ? window.location.pathname : '').toLowerCase();
+  if (pathLower.includes('/paginas/apps') || pathLower.includes('/sbone')) {
+    clearPreloading();
+    return;
+  }
+
   const navEntries = window.performance && window.performance.getEntriesByType
     ? window.performance.getEntriesByType('navigation')
     : null;
